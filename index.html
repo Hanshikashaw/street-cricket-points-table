@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Street Cricket Tournament</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Street Cricket Tournament</h1>
+    </header>
+
+    <main>
+        <p id="status" role="status">Loading tournament data…</p>
+
+        <div id="tournament" hidden>
+            <p id="greeting"></p>
+
+            <section>
+                <h2 id="standings-heading">Points Table</h2>
+
+                <div class="table-wrapper" role="region"
+                     aria-labelledby="standings-heading" tabindex="0">
+                    <table aria-labelledby="standings-heading">
+                        <thead>
+                            <tr>
+                                <th scope="col">Team</th>
+                                <th scope="col">Played</th>
+                                <th scope="col">Won</th>
+                                <th scope="col">Lost</th>
+                                <th scope="col">Tied</th>
+                                <th scope="col">Points</th>
+                                <th scope="col">Run Difference</th>
+                            </tr>
+                        </thead>
+                        <tbody id="standings-body"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section>
+                <h2>Match Results</h2>
+                <ol id="match-results"></ol>
+            </section>
+        </div>
+    </main>
+
+    <dialog id="welcome-dialog" aria-labelledby="welcome-heading">
+        <h2 id="welcome-heading">Welcome</h2>
+
+        <form id="nickname-form">
+            <label for="nickname">What’s your nickname?</label>
+            <input id="nickname" type="text" maxlength="30" required autofocus>
+            <button type="submit">Next</button>
+        </form>
+
+        <form id="team-form" hidden>
+            <label for="favourite-team">Which team are you cheering for?</label>
+            <select id="favourite-team" required>
+                <option value="">Choose a team</option>
+            </select>
+            <button type="submit">Show points table</button>
+        </form>
+    </dialog>
+</body>
+</html>

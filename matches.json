@@ -1,0 +1,20 @@
+{
+    "teams": [
+        "Street Kings",
+        "Park Strikers",
+        "Lane Legends",
+        "Boundary Boys",
+        "Riverside XI"
+    ],
+    "matches": [
+        { "teamA": "Street Kings", "teamB": "Park Strikers", "scoreA": 80, "scoreB": 65 },
+        { "teamA": "Lane Legends", "teamB": "Boundary Boys", "scoreA": 72, "scoreB": 72 },
+        { "teamA": "Street Kings", "teamB": "Lane Legends", "scoreA": 61, "scoreB": 75 },
+        { "teamA": "Park Strikers", "teamB": "Boundary Boys", "scoreA": 90, "scoreB": 82 },
+        { "teamA": "Street Kings", "teamB": "Boundary Boys", "scoreA": 85, "scoreB": 60 },
+        { "teamA": "Park Strikers", "teamB": "Lane Legends", "scoreA": 71, "scoreB": 68 },
+        { "teamA": "Street Kings", "teamB": "Park Strikers", "scoreA": 58, "scoreB": 64 },
+        { "teamA": "Lane Legends", "teamB": "Boundary Boys", "scoreA": 52, "scoreB": 0 },
+        { "teamA": "Street Kings", "teamB": "Lane Legends", "scoreA": null, "scoreB": 59 }
+    ]
+}
